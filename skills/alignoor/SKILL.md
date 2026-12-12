@@ -1,9 +1,9 @@
 ---
-name: alignment
+name: alignoor
 description: Audit and fix UI alignment - that everything meant to be centered is actually centered, that components follow the margins (gutters) set by the layout above them instead of inventing their own, and that margins use the same values at every screen size. Measures the rendered page at several widths and checks the code, then fixes at the level that owns the spacing. Use when the user says something looks off-center, misaligned, crooked or "not lined up", edges or margins don't match, spacing differs between mobile and desktop, or asks for an alignment, spacing or margin check or pass on a page or component.
 ---
 
-# Alignment
+# Alignoor
 
 Check that the UI lines up, and fix what doesn't. Three rules, in this order:
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Alignoor"
+  short_description: "Centered is centered, margins follow the layout, same at every screen size"
+  default_prompt: "Use $alignoor to check that this page is centered and its margins line up at every screen size."

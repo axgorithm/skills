@@ -23,9 +23,9 @@ npx skills add axcap1/skills --skill declutter
 
 Add `-g` to install it for all your projects instead of the current one.
 
-## alignment
+## alignoor
 
-Something looks slightly off, but you can't say what. `alignment` measures the real page and checks the code against three rules:
+Something looks slightly off, but you can't say what. `alignoor` measures the real page and checks the code against three rules:
 
 1. **Centered means centered.** Titles, button labels, icons, dialogs and badges sit exactly on the center of the box they belong to, within 1px. That means the visible box (the button, the header bar, the card), not just some wrapper.
 2. **Margins come from above.** The page, section or card owns the gutter. Everything inside lines up on it instead of adding its own margin, and full-width bands put their content back on the same edge.
@@ -38,7 +38,7 @@ Use it when a page looks off-center or misaligned, when edges don't line up, or 
 ### Install
 
 ```sh
-npx skills add axcap1/skills --skill alignment
+npx skills add axcap1/skills --skill alignoor
 ```
 
 Measuring needs the app running, plus either a browser tool in your agent or Playwright (`npm i playwright-core`; it uses your installed Chrome if Playwright's own browser is missing). Without either, it does the code checks only and says so.

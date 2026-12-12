@@ -1,5 +1,5 @@
 /*
- * alignment/measure.js
+ * alignoor/measure.js
  *
  * Measures the rendered page at the current viewport size and returns a JSON report:
  *   centering  - things laid out to be centered, and how far off center they really are
