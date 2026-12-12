@@ -1,0 +1,4 @@
+interface:
+  display_name: "Declutter"
+  short_description: "3-4 cleaner, calmer options for a UI element, same core UX"
+  default_prompt: "Use $declutter to give me options for making this UI element clearer and less busy."
