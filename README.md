@@ -43,6 +43,24 @@ npx skills add axcap1/skills --skill alignoor
 
 Measuring needs the app running, plus either a browser tool in your agent or Playwright (`npm i playwright-core`; it uses your installed Chrome if Playwright's own browser is missing). Without either, it does the code checks only and says so.
 
+## landing-copywrite
+
+A wedding venue opens with “The perfect setting for your big day.” You have to dig through the FAQ to find out you can hold two dates while you decide. Here’s how `landing-copywrite` puts that detail to work.
+
+> **Still choosing between two wedding dates?**
+>
+> We’ll hold both for 48 hours at no charge. Your deposit confirms the date you choose.
+>
+> **See available dates**
+
+Use it to draft a landing page from a brief, rewrite a section, or compare two versions. It checks what the product can promise, what the visitor still needs to know, and what actually happens when they click.
+
+### Install
+
+```sh
+npx skills add axgorithm/skills --skill landing-copywrite
+```
+
 ## License
 
 MIT

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Landing Copywrite"
+  short_description: "Write, sharpen, and review landing page copy"
+  default_prompt: "Use $landing-copywrite to turn this brief or draft into clear landing page copy with a concrete promise and a specific next step."
